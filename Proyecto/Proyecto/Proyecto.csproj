@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build">
+  <PropertyGroup>
+    <ProjectGuid>{B07CA6ED-CF0D-4B27-B29C-C96DF2B1BF1B}</ProjectGuid>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Proyecto</RootNamespace>
+    <AssemblyName>Proyecto</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkProfile>Client</TargetFrameworkProfile>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugSymbols>True</DebugSymbols>
+    <DebugType>Full</DebugType>
+    <Optimize>False</Optimize>
+    <CheckForOverflowUnderflow>True</CheckForOverflowUnderflow>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DebugSymbols>False</DebugSymbols>
+    <DebugType>None</DebugType>
+    <Optimize>True</Optimize>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+    <DefineConstants>TRACE</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="MySql.Data">
+      <HintPath>..\..\xdd\MySql.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Class.cs" />
+    <Compile Include="ClassSesion.cs" />
+    <Compile Include="FormAdministrador.cs" />
+    <Compile Include="FormAdministrador.Designer.cs">
+      <DependentUpon>FormAdministrador.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormJugador.cs" />
+    <Compile Include="FormJugador.Designer.cs">
+      <DependentUpon>FormJugador.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormModuloDialog.cs" />
+    <Compile Include="FormModuloDialog.Designer.cs">
+      <DependentUpon>FormModuloDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormModulos.cs" />
+    <Compile Include="FormModulos.Designer.cs">
+      <DependentUpon>FormModulos.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormPregunta.cs" />
+    <Compile Include="FormPregunta.Designer.cs">
+      <DependentUpon>FormPregunta.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormPreguntaDialog.cs" />
+    <Compile Include="FormPreguntaDialog.Designer.cs">
+      <DependentUpon>FormPreguntaDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormUsuarioDialog.cs" />
+    <Compile Include="FormUsuarioDialog.Designer.cs">
+      <DependentUpon>FormUsuarioDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainForm.cs" />
+    <Compile Include="MainForm.Designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainForm.Designer1.cs">
+      <DependentUpon>MainForm.resx</DependentUpon>
+      <AutoGen>True</AutoGen>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="FormAdministrador.resx">
+      <DependentUpon>FormAdministrador.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormJugador.resx">
+      <DependentUpon>FormJugador.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormModuloDialog.resx">
+      <DependentUpon>FormModuloDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormModulos.resx">
+      <DependentUpon>FormModulos.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormPregunta.resx">
+      <DependentUpon>FormPregunta.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormPreguntaDialog.resx">
+      <DependentUpon>FormPreguntaDialog.Designer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormUsuarioDialog.resx">
+      <DependentUpon>FormUsuarioDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainForm.resx">
+      <DependentUpon>MainForm.cs</DependentUpon>
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>MainForm.Designer1.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

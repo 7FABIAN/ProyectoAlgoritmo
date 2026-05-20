@@ -1,0 +1,63 @@
+C:\Users\NBS Store\Desktop\Proyecto\Proyecto\bin\Debug\Proyecto.exe
+C:\Users\NBS Store\Desktop\Proyecto\Proyecto\bin\Debug\Proyecto.pdb
+C:\Users\NBS Store\Desktop\Proyecto\Proyecto\obj\Debug\Proyecto.csprojResolveAssemblyReference.cache
+C:\Users\NBS Store\Desktop\Proyecto\Proyecto\obj\Debug\Proyecto.exe
+C:\Users\NBS Store\Desktop\Proyecto\Proyecto\obj\Debug\Proyecto.pdb
+C:\Users\NBS Store\Desktop\Proyecto\Proyecto\obj\Debug\Proyecto.csproj.GenerateResource.Cache
+C:\Users\NBS Store\Desktop\Proyecto\Proyecto\obj\Debug\Proyecto.FormAdministrador.resources
+C:\Users\NBS Store\Desktop\Proyecto\Proyecto\obj\Debug\Proyecto.FormJugador.resources
+C:\Users\NBS Store\Desktop\Proyecto\Proyecto\obj\Debug\Proyecto.FormLogin.resources
+C:\Users\NBS Store\Desktop\Proyecto\Proyecto\obj\Debug\Proyecto.FormModulos.resources
+C:\Users\Josue\Desktop\Proyecto\Proyecto\Proyecto\bin\Debug\Proyecto.exe
+C:\Users\Josue\Desktop\Proyecto\Proyecto\Proyecto\bin\Debug\Proyecto.pdb
+C:\Users\Josue\Desktop\Proyecto\Proyecto\Proyecto\obj\Debug\Proyecto.csprojResolveAssemblyReference.cache
+C:\Users\Josue\Desktop\Proyecto\Proyecto\Proyecto\obj\Debug\Proyecto.FormAdministrador.resources
+C:\Users\Josue\Desktop\Proyecto\Proyecto\Proyecto\obj\Debug\Proyecto.FormJugador.resources
+C:\Users\Josue\Desktop\Proyecto\Proyecto\Proyecto\obj\Debug\Proyecto.FormModulos.resources
+C:\Users\Josue\Desktop\Proyecto\Proyecto\Proyecto\obj\Debug\Proyecto.FormLogin.resources
+C:\Users\Josue\Desktop\Proyecto\Proyecto\Proyecto\obj\Debug\Proyecto.csproj.GenerateResource.Cache
+C:\Users\Josue\Desktop\Proyecto\Proyecto\Proyecto\obj\Debug\Proyecto.exe
+C:\Users\Josue\Desktop\Proyecto\Proyecto\Proyecto\obj\Debug\Proyecto.pdb
+C:\Users\Josue\Desktop\Proyecto\Proyecto\Proyecto\obj\Debug\Proyecto.FormPregunta.resources
+C:\Users\Josue\Desktop\Proyecto\Proyecto\Proyecto\obj\Debug\Proyecto.FormPreguntaDialog.resources
+C:\Users\Josue\Desktop\Proyecto\Proyecto\Proyecto\obj\Debug\Proyecto.FormModuloDialog.resources
+C:\Users\Josue\Desktop\Proyecto - finalizado\Proyecto\Proyecto\bin\Debug\Proyecto.exe
+C:\Users\Josue\Desktop\Proyecto - finalizado\Proyecto\Proyecto\bin\Debug\Proyecto.pdb
+C:\Users\Josue\Desktop\Proyecto - finalizado\Proyecto\Proyecto\obj\Debug\Proyecto.csprojResolveAssemblyReference.cache
+C:\Users\Josue\Desktop\Proyecto - finalizado\Proyecto\Proyecto\obj\Debug\Proyecto.FormAdministrador.resources
+C:\Users\Josue\Desktop\Proyecto - finalizado\Proyecto\Proyecto\obj\Debug\Proyecto.FormJugador.resources
+C:\Users\Josue\Desktop\Proyecto - finalizado\Proyecto\Proyecto\obj\Debug\Proyecto.FormModuloDialog.resources
+C:\Users\Josue\Desktop\Proyecto - finalizado\Proyecto\Proyecto\obj\Debug\Proyecto.FormModulos.resources
+C:\Users\Josue\Desktop\Proyecto - finalizado\Proyecto\Proyecto\obj\Debug\Proyecto.FormPregunta.resources
+C:\Users\Josue\Desktop\Proyecto - finalizado\Proyecto\Proyecto\obj\Debug\Proyecto.FormPreguntaDialog.resources
+C:\Users\Josue\Desktop\Proyecto - finalizado\Proyecto\Proyecto\obj\Debug\Proyecto.FormLogin.resources
+C:\Users\Josue\Desktop\Proyecto - finalizado\Proyecto\Proyecto\obj\Debug\Proyecto.csproj.GenerateResource.Cache
+C:\Users\Josue\Desktop\Proyecto - finalizado\Proyecto\Proyecto\obj\Debug\Proyecto.exe
+C:\Users\Josue\Desktop\Proyecto - finalizado\Proyecto\Proyecto\obj\Debug\Proyecto.pdb
+C:\Users\Josue\Desktop\Proyecto - finalizado - copia\Proyecto\Proyecto\bin\Debug\Proyecto.exe
+C:\Users\Josue\Desktop\Proyecto - finalizado - copia\Proyecto\Proyecto\bin\Debug\Proyecto.pdb
+C:\Users\Josue\Desktop\Proyecto - finalizado - copia\Proyecto\Proyecto\obj\Debug\Proyecto.csprojResolveAssemblyReference.cache
+C:\Users\Josue\Desktop\Proyecto - finalizado - copia\Proyecto\Proyecto\obj\Debug\Proyecto.FormAdministrador.resources
+C:\Users\Josue\Desktop\Proyecto - finalizado - copia\Proyecto\Proyecto\obj\Debug\Proyecto.FormJugador.resources
+C:\Users\Josue\Desktop\Proyecto - finalizado - copia\Proyecto\Proyecto\obj\Debug\Proyecto.FormModuloDialog.resources
+C:\Users\Josue\Desktop\Proyecto - finalizado - copia\Proyecto\Proyecto\obj\Debug\Proyecto.FormModulos.resources
+C:\Users\Josue\Desktop\Proyecto - finalizado - copia\Proyecto\Proyecto\obj\Debug\Proyecto.FormPregunta.resources
+C:\Users\Josue\Desktop\Proyecto - finalizado - copia\Proyecto\Proyecto\obj\Debug\Proyecto.FormPreguntaDialog.resources
+C:\Users\Josue\Desktop\Proyecto - finalizado - copia\Proyecto\Proyecto\obj\Debug\Proyecto.FormLogin.resources
+C:\Users\Josue\Desktop\Proyecto - finalizado - copia\Proyecto\Proyecto\obj\Debug\Proyecto.csproj.GenerateResource.Cache
+C:\Users\Josue\Desktop\Proyecto - finalizado - copia\Proyecto\Proyecto\obj\Debug\Proyecto.exe
+C:\Users\Josue\Desktop\Proyecto - finalizado - copia\Proyecto\Proyecto\obj\Debug\Proyecto.pdb
+C:\Users\NBS Store\Desktop\Proyecto - finalizado - copia\Proyecto\Proyecto\bin\Debug\Proyecto.exe
+C:\Users\NBS Store\Desktop\Proyecto - finalizado - copia\Proyecto\Proyecto\bin\Debug\Proyecto.pdb
+C:\Users\NBS Store\Desktop\Proyecto - finalizado - copia\Proyecto\Proyecto\obj\Debug\Proyecto.csprojResolveAssemblyReference.cache
+C:\Users\NBS Store\Desktop\Proyecto - finalizado - copia\Proyecto\Proyecto\obj\Debug\Proyecto.FormAdministrador.resources
+C:\Users\NBS Store\Desktop\Proyecto - finalizado - copia\Proyecto\Proyecto\obj\Debug\Proyecto.FormJugador.resources
+C:\Users\NBS Store\Desktop\Proyecto - finalizado - copia\Proyecto\Proyecto\obj\Debug\Proyecto.FormModuloDialog.resources
+C:\Users\NBS Store\Desktop\Proyecto - finalizado - copia\Proyecto\Proyecto\obj\Debug\Proyecto.FormModulos.resources
+C:\Users\NBS Store\Desktop\Proyecto - finalizado - copia\Proyecto\Proyecto\obj\Debug\Proyecto.FormPregunta.resources
+C:\Users\NBS Store\Desktop\Proyecto - finalizado - copia\Proyecto\Proyecto\obj\Debug\Proyecto.FormPreguntaDialog.resources
+C:\Users\NBS Store\Desktop\Proyecto - finalizado - copia\Proyecto\Proyecto\obj\Debug\Proyecto.FormUsuarioDialog.resources
+C:\Users\NBS Store\Desktop\Proyecto - finalizado - copia\Proyecto\Proyecto\obj\Debug\Proyecto.FormLogin.resources
+C:\Users\NBS Store\Desktop\Proyecto - finalizado - copia\Proyecto\Proyecto\obj\Debug\Proyecto.csproj.GenerateResource.Cache
+C:\Users\NBS Store\Desktop\Proyecto - finalizado - copia\Proyecto\Proyecto\obj\Debug\Proyecto.exe
+C:\Users\NBS Store\Desktop\Proyecto - finalizado - copia\Proyecto\Proyecto\obj\Debug\Proyecto.pdb

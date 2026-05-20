@@ -1,0 +1,101 @@
+====================================
+PLATAFORMA EDUCATIVA - README.txt
+====================================
+
+Autor: Estudiantes de II Semestre Informatica Iujo. Hecho por Josue Zavarce, Luis Alvarez, Angel rodriguez, Fabian, Sabrina
+Tecnología: C# WinForms + MySQL (SharpDevelop 4.4, .NET 4.0)
+
+------------------------------------------------------------
+¿QUÉ ES ESTO?
+------------------------------------------------------------
+Es un sistema de aprendizaje con módulos, preguntas tipo test,
+puntuación (suma +10 / resta -5) y soporte bilingüe (español/inglés).
+Hay dos roles: JUGADOR (responde preguntas) y ADMINISTRADOR (gestiona
+usuarios, módulos y preguntas).
+
+------------------------------------------------------------
+REQUISITOS PARA EJECUTAR
+------------------------------------------------------------
+1. Tener MySQL instalado y corriendo (ej. XAMPP, WAMP).
+2. Crear una base de datos llamada "plataforma_educativa".
+3. Ejecutar el script SQL (no incluido) para crear las tablas:
+   - usuarios (id, nombre, clave, rol, puntos)
+   - modulos (id, nombre_es, nombre_en)
+   - preguntas (id, modulo_id, texto_es, texto_en, imagen_url)
+   - opciones (id, pregunta_id, texto_es, texto_en, es_correcta)
+4. Verificar la cadena de conexión en el archivo Class.cs:
+   server=localhost;database=plataforma_educativa;uid=root;pwd=;SslMode=none;
+   (Cambiar usuario/contraseña si es necesario).
+
+------------------------------------------------------------
+CÓMO USAR LA APLICACIÓN
+------------------------------------------------------------
+
+=== INICIO DE SESIÓN ===
+- Al abrir el programa, verás el formulario de login.
+- Ingresa tu nombre de usuario y contraseña (ya deben existir en la BD).
+- Marca "Mostrar contraseña" si quieres ver lo que escribes.
+- Haz clic en "Iniciar sesión".
+
+=== SI ERES JUGADOR ===
+- Verás tu puntuación actual.
+- Selecciona el idioma (Español/English) ANTES de entrar a los módulos.
+- Haz clic en "Ver Módulos".
+- Aparecerán botones con los módulos disponibles. Elige uno.
+- Responde las preguntas una por una:
+   * Cada respuesta correcta suma 10 puntos.
+   * Cada respuesta incorrecta resta 5 puntos (el mínimo es 0).
+   * Después de cada respuesta, verás un mensaje con el resultado.
+- Al terminar todas las preguntas del módulo, volverás a la lista de módulos
+  y tu puntaje total se actualizará.
+- Puedes cerrar sesión cuando quieras.
+
+=== SI ERES ADMINISTRADOR ===
+- Se abrirá una ventana con tres pestañas: Usuarios, Módulos y Preguntas.
+
+--- Pestaña USUARIOS ---
+- Verás todos los usuarios registrados.
+- Botón "Agregar": ingresa nombre, contraseña y rol (Jugador/Administrador).
+- Botón "Eliminar": selecciona un usuario y confirma.
+
+--- Pestaña MÓDULOS ---
+- Lista de módulos con nombre en español e inglés.
+- Botón "Agregar": escribe ambos nombres.
+- Botón "Eliminar": elimina el módulo y TODAS sus preguntas (confirmar).
+
+--- Pestaña PREGUNTAS ---
+- Lista de preguntas existentes (módulo, texto, imagen).
+- Botón "Agregar":
+   * Selecciona el módulo.
+   * Escribe el texto de la pregunta en español e inglés.
+   * Opcional: URL de imagen (solo se muestra si el módulo se llama exactamente "Arquitectura del computador").
+   * En el grid de opciones, completa las 4 filas (texto español e inglés) y marca al menos una como correcta.
+- Botón "Eliminar": borra la pregunta y sus opciones.
+
+------------------------------------------------------------
+DETALLES IMPORTANTES
+------------------------------------------------------------
+- El puntaje se guarda en la BD inmediatamente después de cada respuesta.
+- El idioma se selecciona en la pantalla del jugador y afecta a los textos
+  de módulos, preguntas y opciones (los datos deben estar en ambos idiomas).
+- Los botones de la ventana de módulos se centran automáticamente al redimensionar.
+- Si un módulo no tiene preguntas, el sistema mostrará un aviso y no dejará entrar.
+
+------------------------------------------------------------
+POSIBLES ERRORES Y SOLUCIONES
+------------------------------------------------------------
+- Error de conexión a MySQL: revisa que el servicio esté activo y la cadena de conexión.
+- Error "CS1002" al compilar: asegúrate de usar SharpDevelop 4.4 con .NET 4.0;
+  no uses sintaxis de C# moderna (cambiar "if (ctrl is Button btn)" por
+  "Button btn = ctrl as Button; if (btn != null)").
+- Al agregar preguntas, si el grid de opciones no muestra las columnas, revisa
+  que el método ConfigurarColumnasDataGridView() se llame en el constructor.
+- Los botones de módulos no se ven centrados: redimensiona la ventana o ciérrala y vuelve a abrir.
+
+------------------------------------------------------------
+CONTACTO
+------------------------------------------------------------
+Este proyecto fue desarrollado con fines educativos.
+Cualquier duda, reportarla al equipo de desarrollo.
+
+¡Disfruta aprendiendo!
